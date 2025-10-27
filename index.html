@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha do Usuário - <span id="login"></span></title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #ffffff;
+            line-height: 1.4;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            width: 100%;
+        }
+        
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow-x: auto;
+            display: block;
+            white-space: nowrap;
+        }
+        
+        table tbody {
+            display: table;
+            width: 100%;
+        }
+        
+        th, td {
+            border: 1px solid #742323;
+            padding: 12px 8px;
+            text-align: left;
+            word-wrap: break-word;
+        }
+        
+        th {
+            width: 40%;
+            background-color: #ffe4e3;
+            font-weight: bold;
+            min-width: 120px;
+        }
+        
+        td {
+            background-color: #eeeeee;
+            width: 60%;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2rem;
+        }
+        
+        h2 {
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            color: #742323;
+        }
+        
+        .centralizada {
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            max-width: 100%;
+            height: auto;
+        }
+        
+        /* Media Queries para diferentes tamanhos de tela */
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 1.5rem;
+            }
+            
+            h2 {
+                font-size: 1.2rem;
+            }
+            
+            .centralizada {
+                width: 200px;
+                height: 200px;
+            }
+            
+            th, td {
+                padding: 8px 6px;
+                font-size: 0.9rem;
+            }
+            
+            th {
+                min-width: 100px;
+            }
+        }
+        
+        @media screen and (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+            
+            h1 {
+                font-size: 1.3rem;
+                margin-bottom: 20px;
+            }
+            
+            h2 {
+                font-size: 1.1rem;
+                margin-top: 30px;
+            }
+            
+            .centralizada {
+                width: 150px;
+                height: 150px;
+            }
+            
+            th, td {
+                padding: 6px 4px;
+                font-size: 0.8rem;
+            }
+            
+            th {
+                width: 35%;
+                min-width: 80px;
+            }
+            
+            td {
+                width: 65%;
+            }
+        }
+        
+        /* Para telas muito pequenas - layout em bloco */
+        @media screen and (max-width: 320px) {
+            table, thead, tbody, th, td, tr {
+                display: block;
+            }
+            
+            tr {
+                border: 1px solid #742323;
+                margin-bottom: 10px;
+                padding: 5px;
+                background-color: #f9f9f9;
+            }
+            
+            th {
+                background-color: #ffe4e3;
+                font-weight: bold;
+                padding: 5px;
+                width: 100%;
+                border-bottom: 1px solid #742323;
+            }
+            
+            td {
+                background-color: #eeeeee;
+                padding: 5px;
+                width: 100%;
+                border: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Ficha do Usuário</h1>
+        <img src="logo_pullmed.png" width="250" height="250" class="centralizada">
+        <h2>Dados gerais</h2>
+        <table>
+            <tr><th>Nome</th><td><span id="nome"></span></td></tr>
+            <tr><th>Data de Nascimento</th><td><span id="data_nascimento"></span></td></tr>
+            <tr><th>Idade</th><td><span id="idade"></span></td></tr>
+            <tr><th>Peso</th><td><span id="peso"></span></td></tr>
+            <tr><th>Altura</th><td><span id="altura"></span></td></tr>
+            <tr><th>Contato de Emergência - Nome</th><td><span id="contato_emerg_nome"></span></td></tr>
+            <tr><th>Contato de Emergência - Grau de Parentesco</th><td><span id="contato_emerg_grau"></span></td></tr>
+            <tr><th>Contato de Emergência - Telefone</th><td><span id="contato_emerg"></span></td></tr>
+        </table>
+        
+        <h2>Dados clínicos</h2>
+        <table>
+            <tr><th>Tipo Sanguíneo</th><td><span id="sangue"></span></td></tr>
+            <tr><th>Transfusão</th><td><span id="transfusao"></span></td></tr>
+            <tr><th>Doação de Órgãos</th><td><span id="doacao_orgaos"></span></td></tr>
+            <tr><th>Alergias</th><td><span id="alergias"></span></td></tr>
+            <tr><th>Doenças Pré-existentes</th><td><span id="doenca_pre"></span></td></tr>
+            <tr><th>Medicações</th><td><span id="medicacoes"></span></td></tr>
+            <tr><th>Cirurgias</th><td><span id="cirurgia"></span></td></tr>
+            <tr><th>Histórico Familiar</th><td><span id="hist_familiar"></span></td></tr>
+            <tr><th>Plano de Saúde</th><td><span id="plano_saude"></span></td></tr>
+            <tr><th>Número do SUS</th><td><span id="sus"></span></td></tr>
+            <tr><th>Dispositivos Implantados</th><td><span id="disp_implantado"></span></td></tr>
+            <tr><th>Observações Adicionais</th><td><span id="obs_adicional"></span></td></tr>
+        </table>
+        
+        <h2>Vacinas</h2>
+        <table>
+            <tr><th>Vacina BCG</th><td><span id="BCG"></span></td></tr>
+            <tr><th>Vacina Hepatite A</th><td><span id="Hepatite A"></span></td></tr>
+            <tr><th>Vacina Hepatite B</th><td><span id="Hepatite B"></span></td></tr>
+            <tr><th>Vacina Penta</th><td><span id="Penta (DTP/Hib/Hep. B)"></span></td></tr>
+            <tr><th>Vacina Pneumocócica</th><td><span id="Pneumocócica 10-valente"></span></td></tr>
+            <tr><th>Vacina VIP</th><td><span id="Vacina Inativada Poliomielite (VIP)"></span></td></tr>
+            <tr><th>Vacina VOP</th><td><span id="Vacina Oral Poliomielite (VOP)"></span></td></tr>
+            <tr><th>Vacina VRH</th><td><span id="Vacina Rotavírus Humano (VRH)"></span></td></tr>
+            <tr><th>Vacina Meningocócica C</th><td><span id="Meningocócica C (conjugada)"></span></td></tr>
+            <tr><th>Vacina Meningocócica ACWY</th><td><span id="Menigocócica ACWY"></span></td></tr>
+            <tr><th>Vacina Febre Amarela</th><td><span id="Febre amarela"></span></td></tr>
+            <tr><th>Vacina Tríplice Viral</th><td><span id="Tríplice viral"></span></td></tr>
+            <tr><th>Vacina DTP</th><td><span id="DTP (tríplice bacteriana)"></span></td></tr>
+            <tr><th>Vacina Varicela</th><td><span id="Varicela"></span></td></tr>
+            <tr><th>Vacina SCR</th><td><span id="SCR (Sarampo, Caxumba e Rubéola)"></span></td></tr>
+            <tr><th>Vacina HPV</th><td><span id="HPV quadrivalente"></span></td></tr>
+            <tr><th>Vacina DT</th><td><span id="dT (dupla adulto)"></span></td></tr>
+            <tr><th>Vacina DTPA</th><td><span id="dTpa (DTP adulto)"></span></td></tr>
+            <tr><th>Vacina COVID-19</th><td><span id="SARS-COV-19"></span></td></tr>
+            <tr><th>Doses da Vacina COVID-19</th><td><span id="doses_cov"></span></td></tr>
+            <tr><th>Fabricante da Vacina COVID-19</th><td><span id="fabricante_cov"></span></td></tr>
+            <tr><th>Vacina H1N1</th><td><span id="H1N1 (Gripe)"></span></td></tr>
+            <tr><th>Ano da Vacina H1N1</th><td><span id="data_h1n1"></span></td></tr>
+            <tr><th>Outras Vacinas</th><td><span id="vac_outras"></span></td></tr>
+        </table>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="supabase-config.js"></script>
+</body>
+</html>
